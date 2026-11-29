@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Voice acting portfolio, character demos, and studio specs for Kevin Rogers.">
+  <title>Kevin Rogers | Voice Actor &amp; Character Artist</title>
+  <link rel="stylesheet" href="voice.css">
+  <script defer src="voice.js"></script>
+</head>
+<body>
+
+  <!-- SECTION: Header & Navigation -->
+  <header>
+    <div class="site-title">
+      <h1>Kevin Rogers</h1>
+      <p>Voice Actor &bull; Character &amp; Commercial Talent</p>
+    </div>
+
+    <nav aria-label="Main Navigation">
+      <ul>
+        <li><a href="index.html" class="active">Welcome &amp; Demos</a></li>
+        <li><a href="resume.html">Credits &amp; Studio</a></li>
+      </ul>
+    </nav>
+
+    <div class="social-links" aria-label="Social Media Links">
+      <a href="https://bsky.app" target="_blank" rel="noopener">Bluesky</a>
+      <a href="https://youtube.com" target="_blank" rel="noopener">YouTube</a>
+      <a href="https://imdb.com" target="_blank" rel="noopener">IMDb</a>
+    </div>
+  </header>
+
+  <!-- SECTION: Main Content -->
+  <main>
+
+    <!-- SECTION: Introduction & Hero Visuals -->
+    <section id="welcome" class="intro-grid">
+      
+      <!-- Left Column: Character / Mascot Art -->
+      <div class="left-illustration">
+        <img src="images/character-mascot.png" alt="Illustrated mascot character wearing studio headphones">
+      </div>
+
+      <!-- Center Column: Bio & Contact Info -->
+      <div class="bio-content">
+        <h2>Bringing Stories to Life</h2>
+        <p>Hi, I'm Kevin ! I'm a remote-ready voice actor specializing in grounded, expressive performances across animation, indie video games, and conversational commercial reads.</p>
+        <div class="contact-box">
+          <p><strong>Direct Booking &amp; Casting Inquiries:</strong></p>
+          <a class="email-link" href="mailto:booking@Kevinrogersvo.example">booking@Kevin rogersvo.example</a>
+          <p><small>Please include project scope, usage terms, and target turnaround times for custom auditions or quotes.</small></p>
+          <p><small>Thank you for listening! Fan mail and general questions are always welcome.</small></p>
+        </div>
+      </div>
+
+      <!-- Right Column: Headshot & Agency/Union Badges -->
+      <div class="right-media">
+        <img class="headshot" src="images/profile-headshot.jpg" alt="Portrait headshot of voice actor Kevin Rogers">
+        <div class="affiliations">
+          <span class="badge">SAG-AFTRA Eligible</span>
+          <span class="badge">Source-Connect Ready</span>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- SECTION: Audio Demos & Dynamic Filter -->
+    <section id="demos" class="audio-demos">
+      <div class="section-header">
+        <h2>Voice Demos</h2>
+        <div class="filter-controls" role="group" aria-label="Filter audio demos">
+          <button type="button" class="filter-btn active" data-category="all">All Demos</button>
+          <button type="button" class="filter-btn" data-category="character">Character &amp; Game</button>
+          <button type="button" class="filter-btn" data-category="commercial">Commercial</button>
+          <button type="button" class="filter-btn" data-category="favorites">Saved (<span id="saved-count">0</span>)</button>
+        </div>
+      </div>
+
+      <!-- JavaScript dynamically renders demo cards here -->
+      <div id="demo-container" class="demo-grid"></div>
+    </section>
+
+  </main>
+
+  <!-- SECTION: Footer -->
+  <footer>
+    <p>&copy; 2026 Kevin Rogers Voiceover. All rights reserved.</p>
+    <div class="footer-social-links">
+      <a href="index.html">Home</a>
+      <a href="resume.html">Resume &amp; Specs</a>
+      <a href="mailto:booking@Kevin rogersvo.example">Email</a>
+    </div>
+  </footer>
+
+</body>
+</html>

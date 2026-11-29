@@ -1,0 +1,9 @@
+voice-portfolio/
+├── index.html
+├── resume.html
+├── styles/
+│   └── voice.css
+├── scripts/
+│   └── voice.js
+└── images/
+    └── (your headshot, logo, and character art)
