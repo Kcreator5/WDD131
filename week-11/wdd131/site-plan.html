@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en-us">
+<head>
+  <meta charset="utf-8" />
+  <title>Site Plan</title>
+  <link type="text/css" rel="stylesheet" href="styles/site-plan.css" />
+</head>
+<body>
+  <header>
+    <h1>[VA website portfolio] Project Plan</h1>
+    <h2>Kevin Rogers</h2>
+    <h2>WDD 131</h2>
+  </header>
+  <main>
+    <hr />
+    <h2>Overview</h2>
+    <h3></h3>
+    <p>The purpose of this website would be to showcase some audio clips for a voice acting portfolio. I plan on becoming a voice actor so I think it would be a great way to display my work and attract potential clients.</p>
+
+    <h3>Audience</h3>
+    <p>The target audience for this website would be potential clients, such as animation studios, game developers, and advertising agencies, who are looking for voice actors for their projects. With the added option of a webpage to show off my work to other clients.</p>
+
+    <h3>Dynamic elements</h3>
+    <p>JavaScript will allow visitors to click on a button to play/pause audio clips for them to listen to. The audio players will be divided into categories such as Character Voices, Commercials, and Narration.</p>
+
+    <hr />
+    <h2>Branding</h2>
+    <h3>Website Logo</h3>
+    <img src="logo-small.png" alt="Logo image" />
+
+    <hr />
+    <h2>Style Guide</h2>
+    <h3>Color Palette:</h3>
+    <p>
+      <img src="color-palette.png" alt="Color palette" />
+      
+
+      </a>
+    </p>
+
+    <table class="colors">
+      <tr>
+        <th>Primary</th>
+        <th>Secondary</th>
+        <th>Accent 1</th>
+        <th>Accent 2</th>
+      </tr>
+      <tr>
+        <td class="primary">[#FF7000]</td>
+        <td class="secondary">[#E56300]</td>
+        <td class="accent1">[#B34D00]</td>
+        <td class="accent2">[#7F3700]</td>
+      </tr>
+    </table>
+
+    <h3>Pseudocode for your project</h3>
+    <pre><code>
+Create the page
+
+Load the website header
+  Display logo and name
+  Display links to Introduction, Voice Demos, and Contact
+
+Load the introduction section
+  Display a short voice actor introduction
+  Display one introductory voice reel
+  Provide a link to the audio demos
+
+Load the demo filter
+  Display buttons for All, Commercial, Character, and Narration
+  When a filter button is selected:
+    Hide demos that do not match the selected category
+    Show demos that match the selected category
+    Highlight the selected filter button
+
+Load each voice demo
+  Display the demo title
+  Display the category
+  Display an audio player
+  When a new demo starts:
+    Pause any previously playing demo
+    Play the selected demo
+
+Load the contact section
+  Display name, email, and message fields
+  Display a submit button
+  When the form is submitted:
+    Check that all required fields contain information
+    If information is missing:
+      Display a message identifying the missing fields
+    Otherwise:
+      Send the form data
+      Display a confirmation message
+      Clear the form fields
+
+Load the footer
+  Display copyright information
+  Display links to available social media accounts    
+</code></pre> <!-- This is a cool thing I found and learned today! this helps with just adding intending into you paragraphs without creating a new h2 every time. Very helpful-->
+
+    <hr />
+    <h2>Wireframes</h2>
+
+<h3>Landing page</h3>
+<p>
+  The page will use a centered header with the logo and name. Below it,
+  an introduction will lead into demo audio categories. Each category
+  will display a title and an audio player. A contact form will appear
+  near the bottom, followed by a footer containing social media links.
+</p>
+
+<pre>
++--------------------------------------+
+|              Header / Logo           |
+|          Name and Navigation         |
++--------------------------------------+
+|            Hero/Introduction         |
+|          Welcome and brief bio       |
++--------------------------------------+
+|            Voice Demo Section        |
+| [Character] [Commercial] [Narration] |
+|       [Audio Player] [Audio Player]  |
++--------------------------------------+
+|             Contact Form             |
+| Name | Email | Message | Submit      |
++--------------------------------------+
+|               Footer                 |
+|          Social Media Links          |
++--------------------------------------+
+</pre>
+
+<h3>Page 2</h3>
+<p>
+  A separate page is not needed. The voice demos and contact form will
+  be included in sections on the landing page.
+</p>
+  </main>
+</body>
+</html>
