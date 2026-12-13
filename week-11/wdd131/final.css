@@ -112,6 +112,7 @@ a {
     letter-spacing: .13em;
     margin: 0 0 .5rem;
     text-transform: uppercase;
+    padding-top: 1rem;
 }
 
 .hero .eyebrow {
